@@ -120,7 +120,7 @@ crashlytics-build.properties
 # Test Framework generated files
 /[Aa]ssets/Resources/PerformanceTestRunInfo.json
 /[Aa]ssets/Resources/PerformanceTestRunInfo.json.meta
-/[Aa]ssets/Resources/PerformanceTestRunSettings.json
+/[Aa]ssets/Resources/PerformanceTestRunSettings.json                                                                                                                                                                               
 /[Aa]ssets/Resources/PerformanceTestRunSettings.json.meta
 /[Aa]ssets/InitTestScene*.unity
 /[Aa]ssets/InitTestScene*.unity.meta
