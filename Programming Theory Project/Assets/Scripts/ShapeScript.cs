@@ -41,9 +41,15 @@ public abstract class ShapeScript : MonoBehaviour
         shapeRenderer.material.color = shapeColor;
     }
 
+    private void OnMouseDown()
+    {
+        Interact();
+        DisplayInfo();
+    }
+
     public abstract void DisplayInfo(); // ABSTRACTION
 
-    public virtual void Interact() // INHERITANCE (Can use "override" keyword for its child class)
+    public virtual void Interact() // INHERITANCE
     {
         Debug.Log("You clicked on " + shapeName + "!");
     }
